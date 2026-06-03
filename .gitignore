@@ -1,0 +1,7 @@
+.zig-cache/
+zig-out/
+.DS_Store
+test_al
+test_al2
+test_mmap
+test_mmap2
